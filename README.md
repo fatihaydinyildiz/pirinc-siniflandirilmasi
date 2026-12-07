@@ -1,0 +1,1 @@
+# pirinc-siniflandirilmasi
